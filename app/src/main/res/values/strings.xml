@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vacations</string>
+    <string name="vacation_manager">Vacations</string>
+    <string name="add_vacation">Add Vacation</string>
+    <string name="destination">Destination</string>
+    <string name="vacation_name">Vacation Name</string>
+    <string name="add_vacation2">Add Vacation</string>
+</resources>
